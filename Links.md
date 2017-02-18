@@ -4,3 +4,6 @@ Link to description of APIL
 
 To an implementation example:
 * http://ctdevattserv.azurewebsites.net/signer/iddemouser1
+
+Blockstack signing app:
+* https://github.com/blockstack/blockstack-auth-js
