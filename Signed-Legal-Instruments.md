@@ -1,5 +1,7 @@
 ## Pointer to Schema Location and Objects
 
+**Applying the following design patter**:
+
 * https://github.com/decentralized-identity/hubs/blob/master/explainer.md
 * /.well-known/identity/:id/collections/schema.org:Event ➜ http://schema.org/Event   
 * /.well-known/identity/:id/collections/hl7.org:Device ➜ https://www.hl7.org/fhir/device.html   
