@@ -7,3 +7,7 @@ To an implementation example:
 
 Blockstack signing app:
 * https://github.com/blockstack/blockstack-auth-js
+
+Lookup / Directory Standards:
+* https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol
+* https://en.wikipedia.org/wiki/WebFinger
