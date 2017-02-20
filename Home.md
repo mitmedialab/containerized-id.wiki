@@ -1,9 +1,10 @@
 
 # Attestation API
 
-## Working Repo: 
+## GitHub Project: 
 
-* https://github.com/decentralized-identity/attestations
+* Working Repo: https://github.com/decentralized-identity/attestations
+* Project Fork: https://github.com/mitmedialab/attestations
 
 ## Description: 
 
