@@ -4,7 +4,8 @@
 ## GitHub Project: 
 
 * Working Repo: https://github.com/decentralized-identity/attestations
-* Project Fork: https://github.com/mitmedialab/attestations
+* MIT Project Fork: https://github.com/mitmedialab/attestations 
+* MIT Project Page: https://mitmedialab.github.io/containerized-id
 
 ## Description: 
 
