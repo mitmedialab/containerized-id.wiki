@@ -1,9 +1,8 @@
 
-## Link to description of Attestation API
-* http://ctdevattserv.azurewebsites.net/index.html
-
-## To an implementation example:
-* http://ctdevattserv.azurewebsites.net/signer/iddemouser1
+## Attestation API
+* Working Repo: https://github.com/decentralized-identity/attestations
+* Description: http://ctdevattserv.azurewebsites.net/index.html
+* Outline use case example: http://ctdevattserv.azurewebsites.net/signer/iddemouser1
 
 ## Blockstack signing app:
 * https://github.com/blockstack/blockstack-auth-js
