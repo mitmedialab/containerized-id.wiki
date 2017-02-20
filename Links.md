@@ -11,5 +11,8 @@
 ## MIT blockchain-based educational certificates
 * http://certificates.media.mit.edu
 
+## MIT OpenID Connect Deployment
+* https://oidc.mit.edu
+
 ## Example KeyBase method for cryptographic accumulation of identity attributes 
 * https://keybase.io/civics
