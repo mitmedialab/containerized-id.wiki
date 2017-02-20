@@ -5,6 +5,7 @@
 * https://github.com/decentralized-identity/attestations
 
 ## Description: 
+* High Level Overview: https://github.com/mitmedialab/containerized-id/wiki/Overview-of-Attestation-API
 * Live: http://ctdevattserv.azurewebsites.net/index.html 
 * Cached [2017-02-20 version](https://github.com/mitmedialab/containerized-id/blob/master/Materials/IdentityAttestationAPI.pdf)
 
