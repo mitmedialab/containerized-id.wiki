@@ -8,3 +8,5 @@
 ## Blockstack signing app:
 * https://github.com/blockstack/blockstack-auth-js
 
+## Example KeyBase method for cryptographic accumulation of identity attributes 
+* https://keybase.io/civics
