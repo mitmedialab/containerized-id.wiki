@@ -1,5 +1,5 @@
 
-## Link to description of APIL
+## Link to description of Attestation API
 * http://ctdevattserv.azurewebsites.net/index.html
 
 ## To an implementation example:
@@ -7,6 +7,9 @@
 
 ## Blockstack signing app:
 * https://github.com/blockstack/blockstack-auth-js
+
+## MIT blockchain-based educational certificates
+* http://certificates.media.mit.edu
 
 ## Example KeyBase method for cryptographic accumulation of identity attributes 
 * https://keybase.io/civics
