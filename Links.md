@@ -12,6 +12,8 @@
 * Live: http://ctdevattserv.azurewebsites.net/signer/iddemouser1 
 * Cached [2017-02-20 version](https://github.com/mitmedialab/containerized-id/blob/master/Materials/ctdevattserv.azurewebsites.pdf))
 
+# Other Relevant Links
+
 ## Blockstack signing app:
 * https://github.com/blockstack/blockstack-auth-js
 
