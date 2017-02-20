@@ -28,10 +28,10 @@
 
 * http://certificates.media.mit.edu
 
-## MIT OpenID Connect Deployment
+## MIT deployment of OpenID Connect
 
 * https://oidc.mit.edu
 
-## Example KeyBase method for cryptographic accumulation of identity attributes 
+## Keybase example method for cryptographic accumulation of identity attributes 
 
 * https://keybase.io/civics
