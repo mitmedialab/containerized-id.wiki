@@ -1,8 +1,8 @@
 
 ## Attestation API
 * Working Repo: https://github.com/decentralized-identity/attestations
-* Description: http://ctdevattserv.azurewebsites.net/index.html ([cached](https://github.com/mitmedialab/containerized-id/blob/master/Materials/IdentityAttestationAPI.pdf))
-* Outline use case example: http://ctdevattserv.azurewebsites.net/signer/iddemouser1
+* Description: http://ctdevattserv.azurewebsites.net/index.html (2017-02-20 [cached](https://github.com/mitmedialab/containerized-id/blob/master/Materials/IdentityAttestationAPI.pdf))
+* Outline use case example: http://ctdevattserv.azurewebsites.net/signer/iddemouser1 (2017-02-20 [cached](https://github.com/mitmedialab/containerized-id/blob/master/Materials/ctdevattserv.azurewebsites.pdf))
 
 ## Blockstack signing app:
 * https://github.com/blockstack/blockstack-auth-js
